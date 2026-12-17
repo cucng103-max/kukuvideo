@@ -1,0 +1,11 @@
+const fs = require('node:fs');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const html = fs.readFileSync(new URL('../index.html', 'file://' + __filename), 'utf8');
+const scripts = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)];
+assert.equal(scripts.length, 1);
+new vm.Script(scripts[0][1], {filename:'index.html:inline.js'});
+for (const id of ['script','split','play','exp','outs','status']) assert.ok(html.includes('id="'+id+'"'), id);
+assert.match(html, /const browserDownloads/);
+assert.doesNotMatch(html, /AIza[\w-]{30,}|sk-[\w-]{20,}|BEGIN [A-Z ]*PRIVATE KEY/);
+console.log('KukuVideo source checks passed');
