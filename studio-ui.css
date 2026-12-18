@@ -1,0 +1,23 @@
+#ku-studio{max-width:1240px;margin:18px auto 0;padding:0 18px;color:#f4f0ff}
+#ku-studio .ku-shell{border:1px solid #66577c;border-radius:19px;background:linear-gradient(125deg,#261c36,#201b2a 60%);overflow:hidden}
+#ku-studio summary{cursor:pointer;padding:15px 20px;list-style:none;font-size:16px;font-weight:800;color:#ffdf9a}
+#ku-studio summary::after{content:'+';float:right}
+#ku-studio details[open] summary::after{content:'−'}
+#ku-studio .ku-inner{padding:0 20px 20px}
+#ku-studio h2{font-size:clamp(1.15rem,3vw,1.65rem);margin:0;color:#fff}
+#ku-studio p{color:#ddd1e9;line-height:1.5;margin:.55rem 0;font-size:14px}
+#ku-studio button{font-size:14px;background:#332543;border-color:#716284;color:#fff}
+#ku-studio button.ku-primary{background:#ffda87;color:#251632;border-color:#ffda87;font-weight:800}
+#ku-studio button:disabled{opacity:.5}
+#ku-studio .ku-row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#ku-studio .ku-fields{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:8px;align-items:end}
+#ku-studio label{display:grid;gap:5px;font-size:14px}
+#ku-studio select,#ku-studio input,#ku-studio textarea{width:100%;min-width:0;background:#181121;border:1px solid #716284;color:#fff;border-radius:9px;padding:7px 9px;box-sizing:border-box;font-size:14px}
+#ku-studio textarea{min-height:120px;resize:vertical}
+#ku-studio .ku-ideas{max-height:250px;overflow:auto;padding-left:22px}
+#ku-studio li{margin:.4rem 0;font-size:14px}
+#ku-studio li button{padding:2px 8px;margin-left:8px}
+#ku-studio .ku-stats{color:#baedda}
+#ku-studio [role=alert]{min-height:20px;color:#ffdf9a}
+#ku-studio :focus-visible{outline:2px solid #f8dc91;outline-offset:2px}
+@media(max-width:690px){#ku-studio .ku-fields{grid-template-columns:1fr 1fr}#ku-studio .ku-inner{padding:0 12px 13px}}

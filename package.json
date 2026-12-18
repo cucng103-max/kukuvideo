@@ -1,0 +1,1 @@
+{"name":"kukuvideo","private":true,"scripts":{"build":"node tools/static.cjs"},"dependencies":{"mp4-muxer":"5.2.2","onnxruntime-web":"1.22.0"}}
